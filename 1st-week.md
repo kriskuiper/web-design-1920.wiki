@@ -11,6 +11,7 @@ Marie identifies herself as Deaf, that does not only mean that she's litteraly d
 - She doesn't know if she likes text to be visible all at once or word by word so that is something I'll have to build both ways for the first prototype
 - Soundwaves don't mean anything to Marie, but rythm could be something valuable (maybe show the words at speaking speed?)
 - I have to do some research about showing emotions of people in a mostly textual interface, maybe look at some examples or proven solutions and then add nonsense or something even more valuable?
+- When using closed captions, names before a sentence would be much clearer to her to know who's speaking
 
 ### First concept
 The first concept I came up with was a WhatsApp-like interface that shows text bubbles step by step:
