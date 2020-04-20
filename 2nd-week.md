@@ -1,6 +1,12 @@
 ## Second meeting
 During the second meeting everyone showed their first concept to Marie. Because of time constraints I chose to show Marie two versions of the same thing. All I wanted to know by showing Marie the prototypes was how she wants the messages to come in (last week she said she had to experience it before she could make a decision).
 
+## Showing off two minor prototypes
+This meeting I wanted to verify how Marie prefers to show the podcast messages: word-by-word or block-by-block? Therefore I created two prototypes using CodeSandbox. The former shows every podcast message block-by-block, the latter shows every spoken word at a certain speed to Marie. After showing them I asked Marie what she preferred but she didn't have a clear opinion about it unfortunately...
+
+1. [Showing messages block by block](https://owg73.csb.app/)
+2. [Showing messages word by word](https://090c1.csb.app/)
+
 ## Meeting notes
 - Marie still doesn't have a clear preference about incoming messages, I therefore chose to come up with a different solution as you can see in the image
 - Who says that the one sound is speech and the other sound is background noise? Marie doesn't know that
