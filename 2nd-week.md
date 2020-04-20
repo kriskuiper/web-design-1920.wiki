@@ -1,1 +1,21 @@
-Some text
+## Second meeting
+During the second meeting everyone showed their first concept to Marie. Because of time constraints I chose to show Marie two versions of the same thing. All I wanted to know by showing Marie the prototypes was how she wants the messages to come in (last week she said she had to experience it before she could make a decision).
+
+## Meeting notes
+- Marie still doesn't have a clear preference about incoming messages, I therefore chose to come up with a different solution as you can see in the image
+- Who says that the one sound is speech and the other sound is background noise? Marie doesn't know that
+- You could show emotions by playing with font-weight and styles
+- Text should be less dry and stand out more if there are heavy emotions in play
+- Reinier's prototype shows the whole text, but opaque, the spoken text gets an opacity of 1 when it is spoken; This way Marie can still see the whole text and also the rhythm of how something is spoken
+- It is hard for Marie to see emotions and text together; This shouldn't be some kind of ping-pong or tennis where Marie is constantly looking to one part of the screen to see emotion and another part to see the written text
+- Emotions could therefore be shown IN the text (in context); I could do this using emoji's or play with the font-weight and -size etc.
+- If there's some overlay over the interface, it has to be opaque because otherwise Marie is afraid she'll miss something of the podcast / film
+- Mohamad's design is looking good from Marie's point of view
+- The dots Mohamad has in it's design show that somebody's speaking
+- DESIGN MOBILE FIRST
+- Marie thinks that emoji's in context are a good solution to show emotions to her
+- Marie thinks a serif-font reads better
+- The fading in of spoken text should go faster in the word-by-word prototype
+- I could give Marie the option to show the whole podcast (all text) at once so she can read at her own speed
+- Every message block indicates that there's a pause in between to Marie
+
