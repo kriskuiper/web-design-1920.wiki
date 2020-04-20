@@ -25,3 +25,7 @@ This meeting I wanted to verify how Marie prefers to show the podcast messages: 
 - I could give Marie the option to show the whole podcast (all text) at once so she can read at her own speed
 - Every message block indicates that there's a pause in between to Marie
 
+## Follow up
+- Build out a full-blown version of the prototype while keeping the above feedback in mind
+- Add as much design as possible because now it just feels a bit boring according to Marie
+- Find a podcast to use for the prototype and transcript some minutes to use as data
