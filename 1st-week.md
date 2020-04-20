@@ -17,3 +17,6 @@ Marie identifies herself as Deaf, that does not only mean that she's litteraly d
 The first concept I came up with was a WhatsApp-like interface that shows text bubbles step by step:
 
 ![First concept sketch]()
+
+## Follow up
+I'm going to build two minor prototypes to find out what Marie prefers when showing new messages to her in a WhatsApp-like interface.
